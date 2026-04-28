@@ -38,7 +38,7 @@ The following table lists the configurable parameters of the chart and their def
 |-------------------|------------------------------------|-------------|
 |replicaCount       |Number of replicas                  |1            |
 |image.repository   |Flask image repository              |myapp-flask  |
-image.tag           |Image tag                           |latest       |
+|image.tag           |Image tag                           |latest       |
 |image.pullPolicy   |Image pull policy                   |IfNotPresent |
 |service.type       |Kubernetes Service type             |NodePort     |
 |service.port       |Service port                        |80           |
@@ -51,6 +51,7 @@ image.tag           |Image tag                           |latest       |
 |redis.host         |Redis service hostname              |redis-service|
 |redis.port         |Redis port                          |6379         |
 |resources          |CPU/Memory resource requests/limits |{}           |
+
 Specify each parameter using the --set key=value argument to helm install or provide a custom values.yaml file
 
 ## Example
