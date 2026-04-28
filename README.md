@@ -72,5 +72,11 @@ helm uninstall my-flask
 ## License
 MIT
 
+## References
+
+- This chart was built with reference to [Helm's official documentation](https://helm.sh/docs/).
+- The Flask applilcation image is built from [python:3.120slim](https://hub.docker.com/_/python).
+
 ## Contributing
 Issues and PRs are welcome
+
