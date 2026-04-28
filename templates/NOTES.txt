@@ -1,0 +1,7 @@
+Thank you for installing {{ .Chart.Name }}.
+
+Your Flask app is available at:
+  http://{{ .Release.Name }}-flask-service:80
+
+To get the MySQL password:
+  kubectl get secret {{ .Release.Name }}-mysql-secret -o jsonpath="{.data.password}" | base64 -d
